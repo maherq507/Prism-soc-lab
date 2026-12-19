@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Virtual machines
+*.vdi
+*.vmdk
+*.vhdx
+*.ova
+
+# Sensitive information
+*.pem
+*.key
+*.p12
+secrets/
+credentials/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
